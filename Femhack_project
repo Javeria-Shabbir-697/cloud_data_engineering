@@ -1,3 +1,5 @@
+https://colab.research.google.com/drive/1lqYFP4WOCq1ObojGyZO3g0NxciHKalEr
+
 --[Femhack-SQLQuery1.sql](https:Femhack-SQLQuery1.sql)
 
 -- Q1: Monthly Bookings
@@ -239,3 +241,9 @@ GROUP BY
     c.full_name
 HAVING COUNT(b.booking_id) > 10
 ORDER BY total_bookings DESC;
+
+
+Tools
+
+Google Colab
+
