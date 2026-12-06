@@ -1,7 +1,17 @@
-1. Phase 1:ERD
+--1. Phase 1:ERD
+[dbo].[bookings]
+[dbo].[customers]
+[dbo].[payments]
+[dbo].[providers]
+[dbo].[reviews]
+[dbo].[services]
+
+--2. Phase 2: Build SahulaDB
+IMG.PNG
+
 
 --[Femhack-SQLQuery1.sql](https:Femhack-SQLQuery1.sql)
-3. Phase 3:12 SQL questions
+--3. Phase 3:12 SQL questions
 -- Q1: Monthly Bookings
 
 SELECT
@@ -249,4 +259,6 @@ https://colab.research.google.com/drive/1lqYFP4WOCq1ObojGyZO3g0NxciHKalEr
 Tools
 draw.io
 Google Colab
+ER Diagram tool
+
 
