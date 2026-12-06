@@ -1,7 +1,7 @@
-https://colab.research.google.com/drive/1lqYFP4WOCq1ObojGyZO3g0NxciHKalEr
+1. Phase 1:ERD
 
 --[Femhack-SQLQuery1.sql](https:Femhack-SQLQuery1.sql)
-
+3. Phase 3:12 SQL questions
 -- Q1: Monthly Bookings
 
 SELECT
@@ -243,7 +243,10 @@ HAVING COUNT(b.booking_id) > 10
 ORDER BY total_bookings DESC;
 
 
-Tools
+--4. Phase 4:Visualise
+https://colab.research.google.com/drive/1lqYFP4WOCq1ObojGyZO3g0NxciHKalEr
 
+Tools
+draw.io
 Google Colab
 
