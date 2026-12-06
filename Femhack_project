@@ -1,4 +1,4 @@
---1. Phase 1:ERD
+--1. Phase 1:ERD  --tables
 [dbo].[bookings]
 [dbo].[customers]
 [dbo].[payments]
