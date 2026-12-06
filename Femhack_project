@@ -253,7 +253,7 @@ HAVING COUNT(b.booking_id) > 10
 ORDER BY total_bookings DESC;
 
 
---4. Phase 4:Visualise
+--4. Phase 4:Visualise --phyton
 https://colab.research.google.com/drive/1lqYFP4WOCq1ObojGyZO3g0NxciHKalEr
 
 Tools
