@@ -1,4 +1,4 @@
-USE BIKESTORE;
+USE BIKESTORES;
 -- Q1: Count how many products each brand has in the catalog.
 -- Show brand name and product count.
 -- Sort by count descending.
